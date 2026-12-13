@@ -2,6 +2,6 @@
 瞳孔分割，一次数图小组项目作业，本库仅用于笔记用，数据集来源于学校，仅用于学习讨论，如有侵权请及时联系下架
 1. [python_code/选图.py](python_code/选图.py):用于随机挑选图片,挑选出的图片在[dataset/images](dataset/images)
 2. [python_code/人工标注.py](python_code/选图.py)：人工标注瞳孔区域，空格确认,R重标[dataset/masks](dataset/masks)
-3. [python_code/Baseline.py](python_code/Baseline.py):初版算法
+3. [python_code/Baseline.py](python_code/Baseline.py):初版算法[dataset/baseline_results](dataset/baseline_results)
 4. [python_code/improve2.py](python_code/improve2.py):针对算法的改进
 5. [虹膜数据集.rar](虹膜数据集.rar):初始数据集，从中选取图片用于实现算法
