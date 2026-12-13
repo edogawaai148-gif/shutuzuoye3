@@ -4,3 +4,4 @@
 2. [python_code/人工标注.py](python_code/选图.py)：人工标注瞳孔区域，空格确认,R重标
 3. [python_code/Baseline.py](python_code/Baseline.py):初版算法
 4. [python_code/improve2.py](python_code/improve2.py):针对算法的改进
+5. [虹膜数据集.rar](虹膜数据集.rar):初始数据集，从中选取图片用于实现算法
