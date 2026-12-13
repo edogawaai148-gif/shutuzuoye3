@@ -5,3 +5,4 @@
 3. [python_code/Baseline.py](python_code/Baseline.py):初版算法[dataset/baseline_results](dataset/baseline_results)
 4. [python_code/improve2.py](python_code/improve2.py):针对算法的改进[dataset/improved_results_v2](dataset/improved_results_v2)
 5. [虹膜数据集.rar](虹膜数据集.rar):初始数据集，从中选取图片用于实现算法
+6. [报告.docx](报告.docx):汇总项目报告，详细算法步骤，改进措施，数据分析可在其中查看
